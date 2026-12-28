@@ -89,6 +89,10 @@ const FIREBASE = {
   projectId: "andonmanu-15b57",
   appId: "1:356901563030:web:0a045a2d8bb79b5a1430b7"
 };
+
+// Preencha com o código das regras do Firebase para a página abrir direto, sem pedir nada.
+// Atenção: assim, qualquer pessoa com o link pode ver, alterar e apagar as linhas.
+const CODIGO_FIXO = "";
 /* ================================ */
 
 const $ = id => document.getElementById(id);
@@ -263,7 +267,7 @@ if (!FIREBASE.projectId) {
   $("demo").hidden = $("painel").hidden = false;
   banco = bancoDeTeste();
   banco.ouvir(mostrar);
-} else if (codigoDoLink() || ler("painel-codigo")) entrar(codigoDoLink() || ler("painel-codigo"));
+} else if (CODIGO_FIXO || codigoDoLink() || ler("painel-codigo")) entrar(CODIGO_FIXO || codigoDoLink() || ler("painel-codigo"));
 else $("entrada").hidden = false;
 </script>
 </body>
